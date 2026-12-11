@@ -1,11 +1,5 @@
 [
     {
-        "device_id": "59021da5ccc3cbec",
-        "key": "MAXO",
-        "expirydate": "07-08-2300",
-        "Allowoffline": true
-    },
-    {
         "device_id": "f9c78e7e6cb7316b",
         "key": "Mahan",
         "expirydate": "07-08-2300",
@@ -33,12 +27,6 @@
         "device_id": "2c83b8349aae5ade",
         "key": "DEXTER",
         "expirydate": "27-11-2026",
-        "Allowoffline": true
-    },
-    {
-        "device_id": "24178ca46ba67e64",
-        "key": "MAXO",
-        "expirydate": "06-09-2029",
         "Allowoffline": true
     }
 ]

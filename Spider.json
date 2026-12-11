@@ -10,5 +10,11 @@
         "key": "MAXO",
         "expirydate": "06-09-2029",
         "Allowoffline": true
+    },
+    {
+        "device_id": "355224e3a98e948d",
+        "key": "Amir",
+        "expirydate": "06-09-2029",
+        "Allowoffline": true
     }
 ]
